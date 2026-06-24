@@ -1,0 +1,32 @@
+# LangChain Core
+
+langchain==0.3.27
+langchain-core==0.3.83
+
+# OpenAI Integration
+
+openai>=1.104.2,<3.0.0
+langchain-openai==0.3.35
+python-dotenv
+langchain-pinecone==0.2.11
+
+
+# Machine Learning Utilities
+
+
+# s3 data loader
+
+unstructured[pdf]==0.18.14
+langchain-text-splitters==0.3.11
+
+fastapi==0.115.12
+pydantic==2.11.7
+uvicorn[standard]==0.34.3
+pinecone==7.3.0
+
+# database
+psycopg
+psycopg-binary==3.3.4
+redis==6.4.0
+
+sentence_transformers==5.6.0

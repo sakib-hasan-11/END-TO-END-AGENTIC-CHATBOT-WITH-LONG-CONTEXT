@@ -1,0 +1,22 @@
+import os
+
+from dotenv import load_dotenv
+from langchain_openai import ChatOpenAI
+
+load_dotenv()
+
+
+def load_model():
+
+    model = ChatOpenAI(
+        model="gpt-4o-mini", 
+        api_key=os.getenv("OPENAI_API_KEY"),
+        temperature=0.3,
+        max_completion_tokens=250
+    )
+
+    return model
+
+
+
+llm = load_model()

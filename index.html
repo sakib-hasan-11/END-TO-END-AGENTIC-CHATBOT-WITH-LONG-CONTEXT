@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SuperNova Travel Agency</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/button.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <div class="background">
+
+        <div class="sun-glow"></div>
+
+        <div class="purple-glow"></div>
+
+        <div class="mountain-layer"></div>
+
+        <div class="airplane-path">
+            ✈
+        </div>
+
+    </div>
+
+    <!-- Navbar -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <span class="logo-dark">Super</span>
+
+            <span class="logo-gradient">Nova</span>
+
+            <p>TRAVEL AGENCY</p>
+
+        </div>
+
+        <nav>
+
+            <a href="#">Home</a>
+
+            <a href="#">Flights</a>
+
+            <a href="#">Buses</a>
+
+            <a href="#">Trains</a>
+
+            <a href="#">Deals</a>
+
+            <a href="#">About Us</a>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero -->
+
+    <main class="hero">
+
+        <div class="hero-content">
+
+            <div class="badge">
+
+                ✦ SMART TRAVEL, LOWEST PRICES
+
+            </div>
+
+            <h1>
+
+                Find the
+
+                <span>Cheapest</span>
+
+                <br>
+
+                Travel Tickets
+
+            </h1>
+
+            <p>
+
+                We compare hundreds of booking platforms to bring you
+                the lowest prices on flights, buses and trains.
+
+            </p>
+
+            <button class="search-btn">
+
+                <i data-lucide="search"></i>
+
+                See The Best Deals
+
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- Chat Widget -->
+
+    <div id="floating-button"></div>
+
+    <!-- ========================= -->
+    <!-- API CONFIG -->
+    <!-- ========================= -->
+
+    <script>
+
+        // Backend URL
+        window.API_URL = "http://127.0.0.1:8000";
+
+        // IMPORTANT:
+        // Same user as your Streamlit app
+        window.USER_ID = "new_customer_1"; //==========================================================================================================
+
+        console.log("Current User:", window.USER_ID);
+
+    </script>
+
+    <!-- Libraries -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- JS -->
+
+    <script src="js/main.js"></script>
+
+    <script src="js/button.js"></script>
+
+    <script>
+
+        lucide.createIcons();
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,265 @@
+/* ==========================================
+   LARGE DESKTOP
+========================================== */
+
+@media (min-width: 1700px) {
+
+    .hero h1{
+        font-size:86px;
+    }
+
+    .hero p{
+        font-size:20px;
+        max-width:700px;
+    }
+
+    .contact-button{
+        width:900px;
+    }
+
+}
+
+
+
+/* ==========================================
+   NORMAL LAPTOP
+========================================== */
+
+@media (max-width:1440px){
+
+    .navbar{
+        padding:0 60px;
+    }
+
+    .hero{
+        padding:0 60px;
+    }
+
+    .hero h1{
+        font-size:64px;
+    }
+
+    .hero p{
+        font-size:17px;
+        max-width:620px;
+    }
+
+    .contact-button{
+        width:760px;
+    }
+
+}
+
+
+
+/* ==========================================
+   SMALL LAPTOP
+========================================== */
+
+@media (max-width:1280px){
+
+    .navbar{
+        padding:0 40px;
+    }
+
+    .hero{
+
+        padding:0 40px;
+
+    }
+
+    .hero h1{
+
+        font-size:56px;
+
+    }
+
+    .hero p{
+
+        max-width:560px;
+
+        font-size:16px;
+
+    }
+
+    .badge{
+
+        font-size:12px;
+
+    }
+
+    .contact-button{
+
+        width:700px;
+
+    }
+
+}
+
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width:992px){
+
+    body{
+
+        overflow:auto;
+
+    }
+
+    .navbar{
+
+        flex-direction:column;
+
+        height:auto;
+
+        gap:20px;
+
+        padding:30px;
+
+    }
+
+    .navbar nav{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:25px;
+
+    }
+
+    .hero{
+
+        height:auto;
+
+        padding:70px 30px 180px;
+
+    }
+
+    .hero h1{
+
+        font-size:48px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .contact-button{
+
+        width:92%;
+
+    }
+
+}
+
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width:768px){
+
+    .hero h1{
+
+        font-size:40px;
+
+        letter-spacing:-1px;
+
+    }
+
+    .hero p{
+
+        font-size:15px;
+
+    }
+
+    .search-btn{
+
+        padding:15px 28px;
+
+        font-size:15px;
+
+    }
+
+    .contact-content{
+
+        flex-direction:column;
+
+        gap:18px;
+
+        text-align:center;
+
+    }
+
+    .contact-btn{
+
+        width:100%;
+
+    }
+
+}
+
+
+
+/* ==========================================
+   VERY SMALL PHONE
+========================================== */
+
+@media (max-width:480px){
+
+    .navbar{
+
+        padding:25px 20px;
+
+    }
+
+    .navbar nav{
+
+        gap:18px;
+
+    }
+
+    .logo span{
+
+        font-size:28px;
+
+    }
+
+    .hero{
+
+        padding:50px 20px 170px;
+
+    }
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+    .badge{
+
+        padding:8px 16px;
+
+        font-size:11px;
+
+    }
+
+    .search-btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+}

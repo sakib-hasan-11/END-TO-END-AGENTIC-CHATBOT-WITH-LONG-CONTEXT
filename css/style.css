@@ -1,0 +1,348 @@
+/* ==========================================
+   GLOBAL VARIABLES
+========================================== */
+
+:root {
+
+    --bg: #F8F5F3;
+
+    --text: #20233A;
+
+    --secondary: #6C728C;
+
+    --purple: #8E84F8;
+
+    --purple-light: #BFA9FF;
+
+    --white: #ffffff;
+
+    --glass: rgba(255,255,255,.35);
+
+    --border: rgba(255,255,255,.55);
+
+    --shadow: 0 20px 60px rgba(67,57,126,.12);
+
+}
+
+
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Inter",sans-serif;
+
+    color:var(--text);
+
+    background:var(--bg);
+
+    overflow:hidden;
+
+    width:100%;
+
+    height:100vh;
+
+}
+
+
+
+/* ==========================================
+   BACKGROUND
+========================================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-10;
+
+    overflow:hidden;
+
+}
+
+
+
+/* Main Gradient */
+
+body{
+
+    background:
+
+    radial-gradient(circle at 15% 25%,
+
+    rgba(255,248,240,.95),
+
+    transparent 32%),
+
+
+    radial-gradient(circle at 90% 10%,
+
+    rgba(213,198,255,.35),
+
+    transparent 30%),
+
+
+    radial-gradient(circle at 80% 80%,
+
+    rgba(250,224,255,.25),
+
+    transparent 35%),
+
+
+    linear-gradient(
+
+    135deg,
+
+    #FCFBFA,
+
+    #F6F1F7,
+
+    #F8F5F2);
+
+}
+
+
+
+/* ==========================================
+   SOFT SUN
+========================================== */
+
+.sun-glow{
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    left:-180px;
+
+    top:180px;
+
+    border-radius:50%;
+
+    background:
+
+    rgba(255,248,240,.95);
+
+    filter:blur(8px);
+
+}
+
+
+
+/* ==========================================
+   PURPLE GLOW
+========================================== */
+
+.purple-glow{
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    right:-120px;
+
+    top:40px;
+
+    border-radius:50%;
+
+    background:
+
+    rgba(187,165,255,.18);
+
+    filter:blur(90px);
+
+}
+
+
+
+/* ==========================================
+   MOUNTAIN LAYER
+========================================== */
+
+.mountain-layer{
+
+    position:absolute;
+
+    left:0;
+
+    bottom:0;
+
+    width:100%;
+
+    height:230px;
+
+    background:
+
+    linear-gradient(
+
+        rgba(214,200,232,.10),
+
+        rgba(213,197,229,.35)
+
+    );
+
+    clip-path:
+
+    polygon(
+
+        0% 72%,
+
+        8% 64%,
+
+        18% 70%,
+
+        32% 60%,
+
+        48% 72%,
+
+        61% 63%,
+
+        73% 69%,
+
+        87% 61%,
+
+        100% 72%,
+
+        100% 100%,
+
+        0% 100%
+
+    );
+
+    filter:blur(1px);
+
+}
+
+
+
+/* ==========================================
+   AIRPLANE
+========================================== */
+
+.airplane-path{
+
+    position:absolute;
+
+    right:10%;
+
+    top:17%;
+
+    font-size:54px;
+
+    color:#B8ADF7;
+
+    opacity:.8;
+
+    animation:floatPlane 7s ease-in-out infinite;
+
+}
+
+
+
+/* ==========================================
+   ANIMATION
+========================================== */
+
+@keyframes floatPlane{
+
+    0%{
+
+        transform:
+
+        translateY(0px)
+
+        rotate(-8deg);
+
+    }
+
+    50%{
+
+        transform:
+
+        translateY(-15px)
+
+        rotate(-4deg);
+
+    }
+
+    100%{
+
+        transform:
+
+        translateY(0px)
+
+        rotate(-8deg);
+
+    }
+
+}
+
+
+
+/* ==========================================
+   LINKS
+========================================== */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+
+
+/* ==========================================
+   BUTTON RESET
+========================================== */
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+
+
+/* ==========================================
+   SELECTION
+========================================== */
+
+::selection{
+
+    background:#B59BFF;
+
+    color:white;
+
+}

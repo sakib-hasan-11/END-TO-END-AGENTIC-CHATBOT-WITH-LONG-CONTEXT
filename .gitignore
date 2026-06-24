@@ -5,7 +5,10 @@ __pycache__/
 
 # C extensions
 *.so
-
+optimizations.md
+app.py
+pipeline_flow.txt
+fact_retrieve_flow.txt
 # Distribution / packaging
 .Python
 build/
@@ -50,7 +53,7 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 cover/
-
+sample_video.mp4
 # Translations
 *.mo
 *.pot

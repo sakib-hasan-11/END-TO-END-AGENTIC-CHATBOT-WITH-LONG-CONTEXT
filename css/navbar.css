@@ -1,0 +1,201 @@
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.navbar {
+
+    width: 100%;
+
+    height: 90px;
+
+    padding: 0 70px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    position: relative;
+
+    z-index: 100;
+
+}
+
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.logo {
+
+    display: flex;
+
+    flex-direction: column;
+
+    cursor: pointer;
+
+}
+
+.logo span {
+
+    font-size: 34px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+}
+
+.logo-dark {
+
+    color: #23253A;
+
+}
+
+.logo-gradient {
+
+    background: linear-gradient(135deg,
+            #7B6DF2,
+            #B18EFF);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
+
+}
+
+.logo p {
+
+    margin-top: 6px;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    color: #7D7D8F;
+
+}
+
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+.navbar nav {
+
+    display: flex;
+
+    gap: 42px;
+
+    align-items: center;
+
+}
+
+.navbar nav a {
+
+    position: relative;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    color: #4E5267;
+
+    transition: .3s ease;
+
+}
+
+
+/* Hover Color */
+
+.navbar nav a:hover {
+
+    color: #22253A;
+
+}
+
+
+/* Underline Animation */
+
+.navbar nav a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -8px;
+
+    width: 0%;
+
+    height: 2px;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+            90deg,
+            #8A7CFF,
+            #C49DFF);
+
+    transition: .35s ease;
+
+}
+
+.navbar nav a:hover::after {
+
+    width: 100%;
+
+}
+
+
+/* ==========================================
+   ACTIVE MENU
+========================================== */
+
+.navbar nav a:first-child {
+
+    color: #23253A;
+
+    font-weight: 600;
+
+}
+
+.navbar nav a:first-child::after {
+
+    width: 100%;
+
+}
+
+
+/* ==========================================
+   FADE ANIMATION
+========================================== */
+
+.navbar {
+
+    animation: navbarFade .9s ease;
+
+}
+
+@keyframes navbarFade {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(-20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
